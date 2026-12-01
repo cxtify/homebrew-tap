@@ -5,13 +5,13 @@
 class Cxtify < Formula
   desc "Store, sync and inherit Claude context topics (say \"see-ex-tify\")"
   homepage "https://github.com/cxtify/cxtify"
-  version "0.8.2"
+  version "0.8.3"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/cxtify/cxtify/releases/download/v0.8.2/cxtify_darwin_amd64.tar.gz"
-      sha256 "e6d17cf64440422e5e86b4615eea1ec78ac9abeff4dd9cb1d8b7c751b605fde9"
+      url "https://github.com/cxtify/cxtify/releases/download/v0.8.3/cxtify_darwin_amd64.tar.gz"
+      sha256 "4005bef9421ca0f7101ba290cbf7832bca74e6dfcd471b2e232c038a086b72c7"
 
       define_method(:install) do
         bin.install "cxtify"
@@ -19,8 +19,8 @@ class Cxtify < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/cxtify/cxtify/releases/download/v0.8.2/cxtify_darwin_arm64.tar.gz"
-      sha256 "4aa8c0ac6ee5d17657835703d73673cc1b7b63c4f5fc2322fe58ec9f51c30c16"
+      url "https://github.com/cxtify/cxtify/releases/download/v0.8.3/cxtify_darwin_arm64.tar.gz"
+      sha256 "22d5c062cd6d55738880aace8ccae20dbcf8dee2aa7b696c019236f1a0e9da25"
 
       define_method(:install) do
         bin.install "cxtify"
@@ -31,16 +31,16 @@ class Cxtify < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/cxtify/cxtify/releases/download/v0.8.2/cxtify_linux_amd64.tar.gz"
-      sha256 "fd726575b5670a08b7b24519754b3c38e725b622e775951896c8cb5f2ddc079c"
+      url "https://github.com/cxtify/cxtify/releases/download/v0.8.3/cxtify_linux_amd64.tar.gz"
+      sha256 "102ee29468f78f31f64ae545bc5c70c8f9418075c183890a0bcba6d9d661d4a0"
       define_method(:install) do
         bin.install "cxtify"
         bin.install_symlink bin/"cxtify" => "ctxify"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/cxtify/cxtify/releases/download/v0.8.2/cxtify_linux_arm64.tar.gz"
-      sha256 "5d287ec7718a874d43bb6e8fa2dd4fdcc304cafaf4547389d9cbec90ba5173e7"
+      url "https://github.com/cxtify/cxtify/releases/download/v0.8.3/cxtify_linux_arm64.tar.gz"
+      sha256 "9f22638e436d7fd53d9ee91820bc17aafa44d50f56cedd09e5708909592841ab"
       define_method(:install) do
         bin.install "cxtify"
         bin.install_symlink bin/"cxtify" => "ctxify"
